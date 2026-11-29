@@ -296,7 +296,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
-          retention-days: 1
+          retention-days: 30   # conservé 30 jours : redéploiement manuel possible par l'appli infra (bananebleue/infra)
 
   pages:
     needs: firmware
